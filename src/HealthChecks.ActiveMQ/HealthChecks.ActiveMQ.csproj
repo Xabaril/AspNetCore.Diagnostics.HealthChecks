@@ -1,0 +1,15 @@
+<Project Sdk="Microsoft.NET.Sdk">
+
+  <PropertyGroup>
+    <TargetFrameworks>$(DefaultLibraryTargetFrameworks)</TargetFrameworks>
+    <PackageTags>$(PackageTags);ActiveMQ;Messaging;Apache.NMS;OpenWire</PackageTags>
+    <Description>HealthChecks.ActiveMQ is the health check package for Apache ActiveMQ Classic.</Description>
+    <VersionPrefix>$(HealthCheckActiveMQ)</VersionPrefix>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <PackageReference Include="Apache.NMS" />
+    <PackageReference Include="Apache.NMS.ActiveMQ" />
+  </ItemGroup>
+
+</Project>

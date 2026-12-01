@@ -3,9 +3,13 @@ comment:
   behavior: new
 
 flags:
+  ActiveMQ:
+    carryforward: true
   ApplicationStatus:
     carryforward: true
   ArangoDb:
+    carryforward: true
+  Artemis:
     carryforward: true
   Aws.S3:
     carryforward: true

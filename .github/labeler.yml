@@ -20,6 +20,10 @@ samples:
   - changed-files:
     - any-glob-to-any-file: [samples/**/*]
 
+activemq:
+  - changed-files:
+    - any-glob-to-any-file: [src/HealthChecks.ActiveMQ/**/*]
+
 applicationstatus:
   - changed-files:
     - any-glob-to-any-file: [src/HealthChecks.ApplicationStatus/**/*]
@@ -27,6 +31,10 @@ applicationstatus:
 arrangodb:
   - changed-files:
     - any-glob-to-any-file: [src/HealthChecks.ArangoDb/**/*]
+
+artemis:
+  - changed-files:
+    - any-glob-to-any-file: [src/HealthChecks.Artemis/**/*]
 
 aws:
   - changed-files:

@@ -67,6 +67,17 @@ services:
         image: rabbitmq
         ports:
           - ${RABBITMQ_PORT}:5672
+    activemq:
+        image: apache/activemq:6.4.0
+        ports:
+          - ${ACTIVEMQ_PORT}:61616
+    artemis:
+        image: apache/artemis:2.57.0-alpine
+        ports:
+          - ${ARTEMIS_PORT}:61616
+        environment:
+          - ARTEMIS_USER=artemis
+          - ARTEMIS_PASSWORD=artemis
     idsvr:
         image: nakah/identityserver4
         ports:

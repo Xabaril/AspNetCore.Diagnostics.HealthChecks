@@ -266,6 +266,11 @@ dotnet_diagnostic.IDE0005.severity = error
 # Enforce formatting https://docs.microsoft.com/en-us/dotnet/fundamentals/code-analysis/style-rules/formatting-rules#rule-id-ide0055-fix-formatting
 dotnet_diagnostic.IDE0055.severity = error
 
+# Use auto property https://learn.microsoft.com/en-us/dotnet/fundamentals/code-analysis/style-rules/ide0032
+# The suggested fix relies on the C# 14 'field' keyword, while these packages target net8.0
+# and are built with SDKs that only support C# 13.
+dotnet_diagnostic.IDE0032.severity = suggestion
+
 # https://github.com/JosefPihrt/Roslynator/blob/master/docs/analyzers/RCS0060.md
 dotnet_diagnostic.RCS0060.severity = warning
 roslynator_blank_line_after_file_scoped_namespace_declaration = true

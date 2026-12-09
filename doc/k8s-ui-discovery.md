@@ -42,7 +42,7 @@ To enable Kubernetes discovery you just need to configure some settings inside t
 }
 ```
 
-By default, it'll use the in-cluster pod config if running inside of a pod and the kubectl config file located at `~/.kube.config` otherwise. This can be overriden by setting a custom cluster host and token, like this:
+By default, it'll use the in-cluster pod config if running inside of a pod and the kubectl config file located at `~/.kube.config` otherwise. This can be overridden by setting a custom cluster host and token, like this:
 
 ```json
 {

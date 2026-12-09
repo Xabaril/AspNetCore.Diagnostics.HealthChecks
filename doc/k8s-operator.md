@@ -6,11 +6,11 @@ The operator also has a namespaced service watcher that can detect new services 
 
 ## Installing HealthChecks Operator
 
-### Intalling with the installer tool
+### Installing with the installer tool
 
 We offer a installer tool for windows and linux, that will install all necessary resources to have your operator up and running in seconds in the healthchecks namespace.
 
-You can download the differente releases from this links:
+You can download the different releases from this links:
 
 - [Windows Release](https://github.com/Xabaril/AspNetCore.Diagnostics.HealthChecks/raw/master/deploy/operator/installer/releases/operator-installer-win.exe)
 - [Linux Release](https://github.com/Xabaril/AspNetCore.Diagnostics.HealthChecks/raw/master/deploy/operator/installer/releases/operator-installer-linux)
@@ -46,9 +46,9 @@ The [HealthCheck operator definition](https://github.com/Xabaril/AspNetCore.Diag
 The scope field (Cluster or Namespaced) is mandatory and will specify to the operator whether it should watch for healthchecks services in the
 same namespace where the UI resource is created or watch to all services in all namespaces.
 
-If you wan't to have different UI's for different namespaced services you should use **Namespaced**
+If you want to have different UI's for different namespaced services you should use **Namespaced**
 
-If you wan't to have a single UI that monitors all the healthchecks from the cluster you should use **Cluster**
+If you want to have a single UI that monitors all the healthchecks from the cluster you should use **Cluster**
 
 Note: The UI resources created by the operator (deployment, service, configmap, secret, etc) will always be created in the metadata specified namespace.
 
@@ -63,8 +63,8 @@ Note: The UI resources created by the operator (deployment, service, configmap, 
 | uiResourcesPath       | Location where the UI static files resources will be served               | UI defaults                                          |
 | uiWebhooksPath        | Location where the Webhooks api                                           | UI defaults                                          |
 | uiNoRelativePaths     | Disable UI front-end relative paths                                       | false                                                |
-| healthChecksPath      | Path where the UI will collect health from endpoints                      | /health (Can be overriden with a service annotation) |
-| healthChecksScheme    | Scheme to be used to collect health from endpoints                        | http (Can be overriden with a service annotation)    |
+| healthChecksPath      | Path where the UI will collect health from endpoints                      | /health (Can be overridden with a service annotation) |
+| healthChecksScheme    | Scheme to be used to collect health from endpoints                        | http (Can be overridden with a service annotation)    |
 | image                 | Image to be used by the UI                                                | xabarilcoding/healthchecksui:latest                  |
 | imagePullPolicy       | Deployment image pull policy                                              | Always                                               |
 | stylesheetContent     | css content used to brand the UI                                          | none                                                 |

@@ -11,7 +11,7 @@ To use this extension first you must configure **Asp.Net Core Health Checks** in
 
 You also need the [**Health Check UI**](https://github.com/Xabaril/AspNetCore.Diagnostics.HealthChecks) as the Release Gate needs to call the endpoint returning the json information on Health Checks.
 
-Once installed and deployed, you can start use this extenstion to use Health Checks as Release Gates
+Once installed and deployed, you can start use this extension to use Health Checks as Release Gates
 
 ### Configuration
 

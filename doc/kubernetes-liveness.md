@@ -38,7 +38,7 @@ Next step, we are going to register the paths that will return our health report
 
 First, we are going to register the path for the "self" check, where the own application will tell us about it's health. Right now, we are always returning a healthy state, but for now, it's ok.
 
-Let's register our endpoint under "/self" path, telling the registrations predicate we wan't to return only the report of the registration called "self". Go to Configure method in the Startup.cs and paste the following code block:
+Let's register our endpoint under "/self" path, telling the registrations predicate we want to return only the report of the registration called "self". Go to Configure method in the Startup.cs and paste the following code block:
 
 
 ```csharp
@@ -50,7 +50,7 @@ Let's register our endpoint under "/self" path, telling the registrations predic
 ```
 
 Launch the project and open a browser or a curl request to 
-http://localhost:{port}/self. The ouput should be the following:
+http://localhost:{port}/self. The output should be the following:
 
 >>clanderas@Mephisto:~$ curl  http://localhost:5000/self
 >>Healthy
@@ -58,7 +58,7 @@ http://localhost:{port}/self. The ouput should be the following:
 Our application self check is on place, returning a 200 status code.
 
 Now is the turn to configure the service dependencies under the path "/ready"
-because once we are working with kubernetes we wan't this path to represent if our service is working and ready because all their dependencies are working as well:
+because once we are working with kubernetes we want this path to represent if our service is working and ready because all their dependencies are working as well:
 
 ```csharp
  app.UseHealthChecks("/ready", new HealthCheckOptions
@@ -170,7 +170,7 @@ While your pods are being created, let's take a look to our deployment.yml file 
           periodSeconds: 15
 ```
 
-As you can see, we are declaring the liveness probe that should be executed against each of our replicas in webapp deployment. This declaration will trigger an http request to the /self path we declared for the app health, giving and initial delay of **10 seconds of margin** to allow the pod initializing correcly. If we don't give **enough delay** so the pod can start the pod will be killed by the orchestrator all the time because we are not giving it time to be ready so we will find ourselves in a start-killed-loop
+As you can see, we are declaring the liveness probe that should be executed against each of our replicas in webapp deployment. This declaration will trigger an http request to the /self path we declared for the app health, giving and initial delay of **10 seconds of margin** to allow the pod initializing correctly. If we don't give **enough delay** so the pod can start the pod will be killed by the orchestrator all the time because we are not giving it time to be ready so we will find ourselves in a start-killed-loop
 
 In the line 23 of the deployment yaml we can find the readiness probe described like this:
 
@@ -184,7 +184,7 @@ In the line 23 of the deployment yaml we can find the readiness probe described 
           periodSeconds: 15
 ```
 
-As you can see the declaration is very similar, but this time we are targetting the path /ready where we are returning the health of all our application dependencies (sql and redis)
+As you can see the declaration is very similar, but this time we are targeting the path /ready where we are returning the health of all our application dependencies (sql and redis)
 
 
 **IMPORTANT**: The difference between a liveness and a readiness check is the liveness check will tell k8s if our pod is healthy. 

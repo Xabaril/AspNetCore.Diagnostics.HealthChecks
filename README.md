@@ -510,7 +510,7 @@ services
     .AddSqlServer("connectionString");
 ```
 
-**Note**: The previous configuration section was HealthChecks-UI, but due to incompatibilies with Azure Web App environment variables, the section has been moved to HealthChecksUI. The UI is retro compatible and it will check the new section first, and fallback to the old section if the new section has not been declared.
+**Note**: The previous configuration section was HealthChecks-UI, but due to incompatibilities with Azure Web App environment variables, the section has been moved to HealthChecksUI. The UI is retro compatible and it will check the new section first, and fallback to the old section if the new section has not been declared.
 
     1.- HealthChecks: The collection of health checks uris to evaluate.
     2.- EvaluationTimeInSeconds: Number of elapsed seconds between health checks.

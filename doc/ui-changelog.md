@@ -15,7 +15,7 @@
 
 - Updated React and other package.json library versions
 - Added Health Checks Execution tags #194
-- The UI no longer has a inteval configuration button. The polling interval is configured in the backend using setup.SetEvaluationTimeInSeconds(seconds);
+- The UI no longer has an interval configuration button. The polling interval is configured in the backend using setup.SetEvaluationTimeInSeconds(seconds);
 - Added Start / Stop polling button #597
 - Added UI settings middleware
 - Added Request Limiting Middleware and setup method to configure max api active requests with setup.SetApiMaxActiveRequests(value);
